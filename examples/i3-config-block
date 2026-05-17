@@ -1,0 +1,3 @@
+# BEGIN i3-snapping
+exec --no-startup-id ~/.local/bin/i3-snap-daemon
+# END i3-snapping
